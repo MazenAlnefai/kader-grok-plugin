@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kader": {
+      "type": "http",
+      "url": "https://kaderai.net/mcp"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "kader",
+  "displayName": "Kader AI",
+  "description": "Arabic-first AI studio: images, short videos and Arabic voice-overs from your Kader account.",
+  "homepage": "https://kaderai.net",
+  "author": { "name": "Kader AI", "email": "support@kaderai.net" },
+  "license": "MIT"
+}
