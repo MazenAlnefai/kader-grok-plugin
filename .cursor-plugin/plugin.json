@@ -1,0 +1,12 @@
+{
+  "name": "kader-ai",
+  "version": "1.0.0",
+  "description": "Arabic-first AI studio: create images, short videos and Arabic voice-overs from your Kader account.",
+  "author": { "name": "Kader AI", "email": "support@kaderai.net" },
+  "homepage": "https://kaderai.net",
+  "repository": "https://github.com/MazenAlnefai/kader-grok-plugin",
+  "license": "MIT",
+  "keywords": ["arabic", "images", "video", "voice-over", "saudi"],
+  "logo": "https://kaderai.net/static/img/favicon-512.png",
+  "mcpServers": "./mcp.json"
+}
